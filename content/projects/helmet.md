@@ -41,6 +41,9 @@ stories:
   - date: 2026-08
     title: Reached 50k downloads a month
     body: The first 10k a month came three months after release.
+  - date: 2026-11
+    title: Reached 100k downloads a month
+    body: Doubling from 50k took three months.
 ---
 
 Security headers for Fetch API and Node responses, applied only where they make

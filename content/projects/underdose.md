@@ -23,17 +23,17 @@ stories:
     body:
       A little variety turned out to help. A second article, keeping up a
       language I already knew, added no load and even spiced up the daily
-      reading. The code now holds any set of learning items per person, one
-      article each a day, while the experience stays restrained.
+      reading. So it now makes room for more than one a day, while the
+      experience stays restrained.
     open: true
-  - title: Generating ahead of sending
+  - date: 2026-11
+    title: Sending from an article pool
     body:
-      Articles are generated the moment they’re sent, so when the model has a
-      bad hour, a retry gets only what’s left of the send window, while people
-      wait for today’s article. Generating a day ahead stretches that to a full
-      day, with nobody waiting. It also opens the way to an article pool, where
-      weak pieces get filtered out by hand before they go out and articles
-      written by language experts can join later.
+      Articles used to be generated the moment they were sent, so a bad hour for
+      the model left people waiting for today’s article. Now they’re generated
+      ahead into a pool that sending draws from, so nobody waits. The pool also
+      lets weak pieces get filtered out by hand before they go out, and articles
+      written by language experts can join it later.
 ---
 
 A way to stay in touch with what you’re learning without ever feeling the load.
