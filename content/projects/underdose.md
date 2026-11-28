@@ -34,6 +34,11 @@ stories:
       ahead into a pool that sending draws from, so nobody waits. The pool also
       lets weak pieces get filtered out by hand before they go out, and articles
       written by language experts can join it later.
+  - title: Optimizing learnability
+    body:
+      Tuning the writing for every level and language, along with the format
+      around it, to make each day’s article easier to read and take in, and
+      gathering feedback from more readers to evaluate how well that works.
 ---
 
 A way to stay in touch with what you’re learning without ever feeling the load.
