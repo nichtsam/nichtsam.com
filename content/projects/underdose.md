@@ -25,7 +25,6 @@ stories:
       language I already knew, added no load and even spiced up the daily
       reading. So it now makes room for more than one a day, while the
       experience stays restrained.
-    open: true
   - date: 2026-11
     title: Sending from an article pool
     body:
@@ -34,6 +33,7 @@ stories:
       ahead into a pool that sending draws from, so nobody waits. The pool also
       lets weak pieces get filtered out by hand before they go out, and articles
       written by language experts can join it later.
+    open: true
   - title: Optimizing learnability
     body:
       Tuning the writing for every level and language, along with the format
