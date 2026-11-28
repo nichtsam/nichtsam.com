@@ -1,5 +1,5 @@
 ---
-name: Helmet
+name: '@nichtsam/helmet'
 startedYear: 2025
 role: Author, maintainer
 stack:
