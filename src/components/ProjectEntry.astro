@@ -21,15 +21,13 @@ const storyDateFormat = new Intl.DateTimeFormat('en', {
 
 <article>
 	<div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-		<h3 class="text-[clamp(36px,3.6vw,48px)] leading-none tracking-[-0.025em]">
-			{name}
-		</h3>
+		<h3 class="text-[36px] leading-none tracking-[-0.025em]">{name}</h3>
 		<p class="font-mono text-[13px] text-muted">
 			{startedYear} — {endedYear ?? 'now'}
 		</p>
 	</div>
 
-	<div class="mt-5 max-w-[640px] space-y-4 text-lg leading-relaxed md:text-xl">
+	<div class="mt-5 max-w-[600px] space-y-4 text-lg leading-relaxed">
 		<Content />
 	</div>
 
@@ -91,11 +89,11 @@ const storyDateFormat = new Intl.DateTimeFormat('en', {
 									: 'border-dashed border-accent text-accent',
 							]}
 						/>
-						<span class="text-lg leading-[1.35] group-hover/summary:text-accent md:text-[19px]">
+						<span class="text-[17px] leading-[1.35] group-hover/summary:text-accent">
 							{story.title}
 						</span>
 					</summary>
-					<p class="mt-2 max-w-[600px] text-base leading-relaxed text-muted md:text-[17px]">
+					<p class="mt-2 max-w-[600px] text-base leading-relaxed text-muted">
 						{story.body}
 					</p>
 					{story.links.length > 0 && (

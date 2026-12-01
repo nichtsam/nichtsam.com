@@ -12,16 +12,14 @@
 	grid-template-columns: minmax(0, 1fr);
 	column-gap: var(--gap);
 	align-items: start;
-	font-size: 19px;
+	font-size: 18px;
 	line-height: 1.65;
 	counter-reset: section;
 
 	@variant md {
-		--section-space: 5.5rem;
-		--heading-offset: 2.5rem;
+		--section-space: 4.5rem;
 
 		grid-template-columns: repeat(12, minmax(0, 1fr));
-		font-size: 21px;
 
 		& > * {
 			grid-column: 4 / -1;
@@ -33,7 +31,7 @@
 	}
 
 	& :where(p, ul, ol, blockquote) {
-		max-width: 680px;
+		max-width: 600px;
 	}
 
 	/* The opening letter drops through the first 3 lines */
@@ -96,7 +94,7 @@
 			/* Lines the first line of the section up with the heading's name */
 			& + * {
 				margin-top: calc(
-					var(--section-space) + var(--heading-offset) + 1.125rem
+					var(--section-space) + var(--heading-offset) + 1.35rem
 				);
 			}
 		}
@@ -104,13 +102,9 @@
 
 	& :where(h3) {
 		margin: 2.4em 0 0.7em;
-		font-size: 23px;
+		font-size: 22px;
 		line-height: 1.2;
 		font-style: italic;
-
-		@variant md {
-			font-size: 26px;
-		}
 	}
 
 	& :where(h4) {
@@ -161,7 +155,7 @@
 	}
 
 	& pre {
-		max-width: 760px;
+		max-width: 680px;
 		margin-bottom: 1.4em;
 		padding: 20px 22px;
 		overflow-x: auto;
@@ -171,7 +165,6 @@
 
 		@variant md {
 			padding: 24px 28px;
-			font-size: 15px;
 		}
 
 		& code {
